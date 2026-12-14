@@ -29,8 +29,8 @@ A lightweight, zero-dependency, single-file replica of the classic Google Chrome
 ### Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/saiabhiv/chrome-dino-runner.git
+   cd chrome-dino-runner
    ```
 2. Open `index.html` directly in any modern web browser—no build tools or local server needed.
 
@@ -39,7 +39,7 @@ A lightweight, zero-dependency, single-file replica of the classic Google Chrome
 2. Navigate to **Settings** → **Pages** in your repository.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 4. Select the `main` branch and `/ (root)` folder, then click **Save**.
-5. Your game will be live at `https://<your-username>.github.io/<your-repo-name>/`.
+5. Your game will be live at `https://saiabhiv.github.io/chrome-dino-runner/`.
 
 ## 📁 Project Structure
 
